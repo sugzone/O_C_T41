@@ -1,6 +1,6 @@
 # 4U Loudest Warning port: working notes
 
-**Git: the user makes all commits in this repo. Don't commit, push, or suggest commits.**
+**Git: Claude may commit and push in this repo, after asking the user first (per the global rule). Suggest commits at natural checkpoints.**
 
 **Working rules (user, 2026-11-26)**
 - **Existing designs are the source of truth.** Look first at the original O_C_T41 boards and docs (analog_rev3, control_rev3, the 2HP expanders, the 14HP panel, `README.md`), plus example projects the user supplies (e.g. modules with both Eurorack and 4U versions). When a question comes up, proactively show how the existing design already handles it. These notes can be wrong or out of date; don't treat them as more authoritative than the original design.
